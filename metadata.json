@@ -1,0 +1,8 @@
+{
+  "name": "Line Coding Worksheet Generator",
+  "description": "Customize dot grids, line patterns, pages & print themes in an offline-ready 100% vector printable worksheet generator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
